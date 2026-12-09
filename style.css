@@ -57,6 +57,8 @@ nav .pesquisa { margin-left: auto; font-size: 14px; padding-right: 0; }
 .aviso { padding: 16px; background: var(--bege); border: 1px solid var(--borda); font-size: 15px; }
 /* Fotografias do mockup, extraídas do PDF e armazenadas localmente. */
 .foto { background-color: var(--fundo); background-image: var(--foto); background-position: center; background-size: cover; display: flex; align-items: center; justify-content: center; min-width: 0; overflow: hidden; }
+/* As fotos já têm descrição acessível no aria-label; ocultamos o texto de reserva. */
+.foto > span { display: none; }
 .hero { display: grid; grid-template-columns: 39% 1fr; background: var(--bege); }
 .hero-texto { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 28px; padding: clamp(32px, 5.55vw, 80px); }
 .hero-foto { min-height: 680px; }
