@@ -1,24 +1,19 @@
-# Elegance — Trabalho acadêmico
+# Elegance
 
-Projeto acadêmico da disciplina ministrada pelo professor Eberton, no curso de Tecnologia em Sistemas para Internet (TSI), IFRN. O objetivo é transformar o mockup da loja fictícia Elegance em páginas web responsivas, utilizando somente HTML e CSS.
+Trabalho acadêmico da disciplina do professor Eberton, do curso de Tecnologia em Sistemas para Internet (TSI) do IFRN.
 
-[Mockup de referência no Figma](https://www.figma.com/design/UBdSboYQsOAtEzEvm4oYML/trabalho-de-eberton?node-id=0-1)
+O projeto consiste na criação de um site responsivo de uma loja fictícia de roupas e acessórios, com base no mockup desenvolvido no Figma.
 
-## Tecnologias
-- HTML5: estrutura, navegação, tabelas e campos nativos.
-- CSS3: identidade visual, Flexbox, Grid e media queries.
+## Tecnologias utilizadas
 
-Não há JavaScript, banco de dados, backend, bibliotecas ou dependências de instalação. Login, checkout, estoque, pagamento, entrega, avaliações e cadastros são demonstrações visuais. Os campos não enviam nem armazenam dados. Não insira informações pessoais ou financeiras reais.
+- HTML5
+- CSS3
 
-## Como executar
-1. Extraia o ZIP ou clone o repositório.
-2. Abra `index.html` no navegador. Também é possível abrir a pasta no VS Code e usar o Live Server.
-3. Navegue pelo catálogo e pelo fluxo demonstrativo: sacola → checkout → agendamento → pagamento → rastreamento.
+## Sobre o projeto
 
-## Páginas
-`index.html`, `produtos.html`, `produto.html`, `login.html`, `cadastro-cliente.html`, `cadastro-entregador.html`, `historia.html`, `guia-tamanhos.html`, `carrinho.html`, `checkout.html`, `pagamento.html`, `agendamento.html`, `rastreamento.html`, `perfil.html`, `feedback.html`.
+O site possui 15 páginas, com versões adaptadas para computadores e dispositivos móveis. As funcionalidades de cadastro, login e compra são demonstrativas, sem integração com banco de dados.
 
-## Observação sobre a referência visual
-As cores, textos, estrutura e proporções foram adaptados dos frames do Figma. As fotografias originais não puderam ser baixadas durante a implementação. Os espaços de imagem estão identificados e reservados, e as fontes possuem alternativas locais (Georgia e Arial) caso Cormorant Garamond e Inter não estejam instaladas. Veja `assets/README.md` para inserir os arquivos originais. O projeto é uma adaptação parcial do visual, não uma reprodução pixel a pixel verificada.
+## Links
 
-Este repositório tem finalidade exclusivamente acadêmica. Não é uma loja real.
+- [Acessar o site](https://vicccviccc.github.io/elegance/)
+- [Mockup no Figma](https://www.figma.com/design/UBdSboYQsOAtEzEvm4oYML/trabalho-de-eberton?node-id=0-1)
