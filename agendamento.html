@@ -1,18 +1,178 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agendamento | Elegance</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Cabeçalho e navegação compartilhados pelas páginas -->
-  <header><div class="topo"><span>Natal, RN</span><a class="marca" href="index.html">Elegance</a><div class="acessos"><a href="login.html">Minha conta</a><i>|</i><a href="produtos.html">Favoritos</a><i>|</i><a href="carrinho.html">Sacola (2)</a></div></div><nav aria-label="Menu principal"><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="produtos.html#roupas">Roupas</a><a href="produtos.html#acessorios">Acessórios</a><a href="guia-tamanhos.html">Guia de Tamanhos</a><a href="historia.html">Nossa História</a><a href="produtos.html" class="pesquisa">⌕ Pesquisar</a></nav></header>
-  <main>
-<div class="container"><div class="intro"><p class="trilha">Início / Checkout / Agendamento</p><h1>Um horário para receber</h1><p>Escolha a data e uma janela de entrega para o seu pedido.</p></div><ol class="etapas"><li class="feito">✓ 1 Dados</li><li class="feito">✓ 2 Endereço</li><li class="atual">● 3 Entrega</li><li class="">○ 4 Pagamento</li><li class="">○ 5 Revisão</li></ol><div class="duas-colunas"><div class="pilha"><div class="aviso">Entregas disponíveis exclusivamente em Natal/RN.</div><section class="painel"><h2>3 · Data da entrega</h2><label class="campo"><span>Data selecionada</span><input type="date" placeholder="" value="2026-10-14"></label><p>Datas disponíveis neste exemplo:</p><div class="opcoes"><label class="opcao"><input type="radio" name="data" checked><span>14/10 · Quarta-feira</span></label><label class="opcao"><input type="radio" name="data"><span>15/10 · Quinta-feira</span></label><label class="opcao"><input type="radio" name="data"><span>16/10 · Sexta-feira</span></label></div><h3>Período e horário</h3><div class="opcoes"><label class="opcao"><input type="radio" name="horario"><span>Manhã · 8h às 10h</span></label><label class="opcao"><input type="radio" name="horario"><span>Manhã · 10h às 12h</span></label><label class="opcao"><input type="radio" name="horario" checked><span>Tarde · 14h às 16h</span></label></div><p>A entrega ocorrerá dentro da janela escolhida; o horário exato pode variar.</p></section><section class="painel"><h2>Endereço de entrega</h2><p>Ana Cliente</p><p>Rua de Exemplo, 120 · Apto. 302<br>Tirol · CEP 59020-000<br>Natal / Rio Grande do Norte</p><a href="checkout.html">Alterar endereço</a></section><section class="painel"><h2>Confira seu agendamento</h2><p>Quarta-feira, 14 de outubro de 2026</p><p>Tarde · Entre 14h e 16h</p><p>Entrega em Natal/RN · R$ 30,00</p><a href="pagamento.html" class="botao">Continuar para pagamento</a><a href="checkout.html" class="botao secundario">Voltar</a></section></div><aside class="pilha"><section class="painel"><h2>Resumo do pedido</h2><article class="item"><div class="foto mini" style="--foto:url('assets/calca.jpg')" role="img" aria-label="Calça de alfaiataria preta"></div><div><h3>Calça de alfaiataria preta</h3><p class="muted">Tamanho M · Preto</p><p>Quantidade: 1</p></div><strong>R$ 980,00</strong></article><article class="item"><div class="foto mini" style="--foto:url('assets/bolsa.jpg')" role="img" aria-label="Bolsa Essencial"></div><div><h3>Bolsa Essencial</h3><p class="muted">Tamanho Único · Azul-marinho</p><p>Quantidade: 1</p></div><strong>R$ 1.490,00</strong></article><div class="linha"><span>Subtotal · 2 itens</span><strong>R$ 2.470,00</strong></div><div class="linha"><span>Entrega em Natal/RN</span><strong>R$ 30,00</strong></div><div class="total"><div class="linha"><span>Total</span><strong>R$ 2.500,00</strong></div></div><p class="muted pequeno">Sem descontos aplicados. Valores demonstrativos.</p></section></aside></div></div>
-  </main>
-  <!-- Rodapé com os acessos institucionais -->
-  <footer><div class="rodape-grid"><div><a class="marca" href="index.html">Elegance</a><p>Um olhar atento para o vestir. Roupas e acessórios escolhidos com cuidado.</p><p>Entregas disponíveis exclusivamente em Natal/RN.</p></div><div><h3>Links rápidos</h3><a href="produtos.html">Produtos</a><a href="produtos.html#roupas">Roupas</a><a href="produtos.html#acessorios">Acessórios</a><a href="guia-tamanhos.html">Guia de tamanhos</a><a href="historia.html">Nossa História</a></div><div><h3>Atendimento</h3><a href="rastreamento.html">Entregas</a><a href="login.html">Minha conta</a><a href="cadastro-entregador.html">Cadastro de entregador</a><a href="feedback.html">Feedback</a><span>Política de privacidade</span><span>Termos de uso</span></div><div><h3>Redes sociais</h3><span>Instagram</span><span>Facebook</span></div></div><div class="rodape-final">© Elegance · Moda e acessórios. Conteúdo e dados demonstrativos.</div></footer>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento | Elegance</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Cabeçalho e navegação compartilhados pelas páginas -->
+    <header>
+      <div class="topo">
+        <span>Natal, RN</span>
+        <a class="marca" href="index.html">Elegance</a>
+        <div class="acessos">
+          <a href="login.html">Minha conta</a>
+          <i>|</i>
+          <a href="produtos.html">Favoritos</a>
+          <i>|</i>
+          <a href="carrinho.html">Sacola (2)</a>
+        </div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="produtos.html#roupas">Roupas</a>
+        <a href="produtos.html#acessorios">Acessórios</a>
+        <a href="guia-tamanhos.html">Guia de Tamanhos</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="produtos.html" class="pesquisa">⌕ Pesquisar</a>
+      </nav>
+    </header>
+    <main>
+      <div class="container">
+        <div class="intro">
+          <p class="trilha">Início / Checkout / Agendamento</p>
+          <h1>Um horário para receber</h1>
+          <p>Escolha a data e uma janela de entrega para o seu pedido.</p>
+        </div>
+        <ol class="etapas">
+          <li class="feito">✓ 1 Dados</li>
+          <li class="feito">✓ 2 Endereço</li>
+          <li class="atual">● 3 Entrega</li>
+          <li class="">○ 4 Pagamento</li>
+          <li class="">○ 5 Revisão</li>
+        </ol>
+        <div class="duas-colunas">
+          <div class="pilha">
+            <div class="aviso">Entregas disponíveis exclusivamente em Natal/RN.</div>
+            <section class="painel">
+              <h2>3 · Data da entrega</h2>
+              <label class="campo">
+                <span>Data selecionada</span>
+                <input type="date" placeholder="" value="2026-10-14">
+              </label>
+              <p>Datas disponíveis neste exemplo:</p>
+              <div class="opcoes">
+                <label class="opcao">
+                  <input type="radio" name="data" checked>
+                  <span>14/10 · Quarta-feira</span>
+                </label>
+                <label class="opcao">
+                  <input type="radio" name="data">
+                  <span>15/10 · Quinta-feira</span>
+                </label>
+                <label class="opcao">
+                  <input type="radio" name="data">
+                  <span>16/10 · Sexta-feira</span>
+                </label>
+              </div>
+              <h3>Período e horário</h3>
+              <div class="opcoes">
+                <label class="opcao">
+                  <input type="radio" name="horario">
+                  <span>Manhã · 8h às 10h</span>
+                </label>
+                <label class="opcao">
+                  <input type="radio" name="horario">
+                  <span>Manhã · 10h às 12h</span>
+                </label>
+                <label class="opcao">
+                  <input type="radio" name="horario" checked>
+                  <span>Tarde · 14h às 16h</span>
+                </label>
+              </div>
+              <p>A entrega ocorrerá dentro da janela escolhida; o horário exato pode variar.</p>
+            </section>
+            <section class="painel">
+              <h2>Endereço de entrega</h2>
+              <p>Ana Cliente</p>
+              <p>Rua de Exemplo, 120 · Apto. 302<br>Tirol · CEP 59020-000<br>Natal / Rio Grande do Norte</p>
+              <a href="checkout.html">Alterar endereço</a>
+            </section>
+            <section class="painel">
+              <h2>Confira seu agendamento</h2>
+              <p>Quarta-feira, 14 de outubro de 2026</p>
+              <p>Tarde · Entre 14h e 16h</p>
+              <p>Entrega em Natal/RN · R$ 30,00</p>
+              <a href="pagamento.html" class="botao">Continuar para pagamento</a>
+              <a href="checkout.html" class="botao secundario">Voltar</a>
+            </section>
+          </div>
+          <aside class="pilha">
+            <section class="painel">
+              <h2>Resumo do pedido</h2>
+              <article class="item">
+                <div class="foto mini" style="--foto:url('assets/calca.jpg')" role="img" aria-label="Calça de alfaiataria preta"></div>
+                <div>
+                  <h3>Calça de alfaiataria preta</h3>
+                  <p class="muted">Tamanho M · Preto</p>
+                  <p>Quantidade: 1</p>
+                </div>
+                <strong>R$ 980,00</strong>
+              </article>
+              <article class="item">
+                <div class="foto mini" style="--foto:url('assets/bolsa.jpg')" role="img" aria-label="Bolsa Essencial"></div>
+                <div>
+                  <h3>Bolsa Essencial</h3>
+                  <p class="muted">Tamanho Único · Azul-marinho</p>
+                  <p>Quantidade: 1</p>
+                </div>
+                <strong>R$ 1.490,00</strong>
+              </article>
+              <div class="linha">
+                <span>Subtotal · 2 itens</span>
+                <strong>R$ 2.470,00</strong>
+              </div>
+              <div class="linha">
+                <span>Entrega em Natal/RN</span>
+                <strong>R$ 30,00</strong>
+              </div>
+              <div class="total">
+                <div class="linha">
+                  <span>Total</span>
+                  <strong>R$ 2.500,00</strong>
+                </div>
+              </div>
+              <p class="muted pequeno">Sem descontos aplicados. Valores demonstrativos.</p>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <!-- Rodapé com os acessos institucionais -->
+    <footer>
+      <div class="rodape-grid">
+        <div>
+          <a class="marca" href="index.html">Elegance</a>
+          <p>Um olhar atento para o vestir. Roupas e acessórios escolhidos com cuidado.</p>
+          <p>Entregas disponíveis exclusivamente em Natal/RN.</p>
+        </div>
+        <div>
+          <h3>Links rápidos</h3>
+          <a href="produtos.html">Produtos</a>
+          <a href="produtos.html#roupas">Roupas</a>
+          <a href="produtos.html#acessorios">Acessórios</a>
+          <a href="guia-tamanhos.html">Guia de tamanhos</a>
+          <a href="historia.html">Nossa História</a>
+        </div>
+        <div>
+          <h3>Atendimento</h3>
+          <a href="rastreamento.html">Entregas</a>
+          <a href="login.html">Minha conta</a>
+          <a href="cadastro-entregador.html">Cadastro de entregador</a>
+          <a href="feedback.html">Feedback</a>
+          <span>Política de privacidade</span>
+          <span>Termos de uso</span>
+        </div>
+        <div>
+          <h3>Redes sociais</h3>
+          <span>Instagram</span>
+          <span>Facebook</span>
+        </div>
+      </div>
+      <div class="rodape-final">© Elegance · Moda e acessórios. Conteúdo e dados demonstrativos.</div>
+    </footer>
+  </body>
 </html>

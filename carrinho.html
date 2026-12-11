@@ -1,18 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carrinho | Elegance</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Cabeçalho e navegação compartilhados pelas páginas -->
-  <header><div class="topo"><span>Natal, RN</span><a class="marca" href="index.html">Elegance</a><div class="acessos"><a href="login.html">Minha conta</a><i>|</i><a href="produtos.html">Favoritos</a><i>|</i><a href="carrinho.html">Sacola (2)</a></div></div><nav aria-label="Menu principal"><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="produtos.html#roupas">Roupas</a><a href="produtos.html#acessorios">Acessórios</a><a href="guia-tamanhos.html">Guia de Tamanhos</a><a href="historia.html">Nossa História</a><a href="produtos.html" class="pesquisa">⌕ Pesquisar</a></nav></header>
-  <main>
-<div class="container"><div class="intro"><p class="trilha">Início / Carrinho</p><h1>Sua sacola</h1><p>Duas escolhas, uma composição. Confira os detalhes antes de continuar.</p></div><div class="duas-colunas"><div class="pilha"><section class="painel"><h2>2 itens na sacola</h2><article class="item"><div class="foto mini" style="--foto:url('assets/calca.jpg')" role="img" aria-label="Calça de alfaiataria preta"></div><div><h3>Calça de alfaiataria preta</h3><p class="muted">Tamanho M · Preto</p><p>Quantidade: 1</p><label class="quantidade">Quantidade <input type="number" value="1" min="1" max="10"></label><span class="muted pequeno">Remoção simulada</span></div><strong>R$ 980,00</strong></article><article class="item"><div class="foto mini" style="--foto:url('assets/bolsa.jpg')" role="img" aria-label="Bolsa Essencial"></div><div><h3>Bolsa Essencial</h3><p class="muted">Tamanho Único · Azul-marinho</p><p>Quantidade: 1</p><label class="quantidade">Quantidade <input type="number" value="1" min="1" max="10"></label><span class="muted pequeno">Remoção simulada</span></div><strong>R$ 1.490,00</strong></article><a href="guia-tamanhos.html">Precisa de ajuda com o tamanho?</a></section><a href="produtos.html" class="botao secundario">Continuar comprando</a></div><aside class="pilha"><section class="painel"><h2>Resumo do pedido</h2><div class="linha"><span>Subtotal · 2 itens</span><strong>R$ 2.470,00</strong></div><div class="linha"><span>Entrega em Natal/RN</span><strong>R$ 30,00</strong></div><div class="total"><div class="linha"><span>Total</span><strong>R$ 2.500,00</strong></div></div><p class="muted pequeno">Sem descontos aplicados. Valores demonstrativos.</p></section><a href="checkout.html" class="botao">Continuar para o checkout</a><div class="aviso">Entregas disponíveis exclusivamente em Natal/RN. O valor de entrega é único para este pedido. Data e horário serão definidos no agendamento.</div></aside></div><p class="muted pequeno">Itens e preços demonstrativos. Não há reserva de estoque nem cobrança neste mockup.</p></div>
-  </main>
-  <!-- Rodapé com os acessos institucionais -->
-  <footer><div class="rodape-grid"><div><a class="marca" href="index.html">Elegance</a><p>Um olhar atento para o vestir. Roupas e acessórios escolhidos com cuidado.</p><p>Entregas disponíveis exclusivamente em Natal/RN.</p></div><div><h3>Links rápidos</h3><a href="produtos.html">Produtos</a><a href="produtos.html#roupas">Roupas</a><a href="produtos.html#acessorios">Acessórios</a><a href="guia-tamanhos.html">Guia de tamanhos</a><a href="historia.html">Nossa História</a></div><div><h3>Atendimento</h3><a href="rastreamento.html">Entregas</a><a href="login.html">Minha conta</a><a href="cadastro-entregador.html">Cadastro de entregador</a><a href="feedback.html">Feedback</a><span>Política de privacidade</span><span>Termos de uso</span></div><div><h3>Redes sociais</h3><span>Instagram</span><span>Facebook</span></div></div><div class="rodape-final">© Elegance · Moda e acessórios. Conteúdo e dados demonstrativos.</div></footer>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | Elegance</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Cabeçalho e navegação compartilhados pelas páginas -->
+    <header>
+      <div class="topo">
+        <span>Natal, RN</span>
+        <a class="marca" href="index.html">Elegance</a>
+        <div class="acessos">
+          <a href="login.html">Minha conta</a>
+          <i>|</i>
+          <a href="produtos.html">Favoritos</a>
+          <i>|</i>
+          <a href="carrinho.html">Sacola (2)</a>
+        </div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="produtos.html#roupas">Roupas</a>
+        <a href="produtos.html#acessorios">Acessórios</a>
+        <a href="guia-tamanhos.html">Guia de Tamanhos</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="produtos.html" class="pesquisa">⌕ Pesquisar</a>
+      </nav>
+    </header>
+    <main>
+      <div class="container">
+        <div class="intro">
+          <p class="trilha">Início / Carrinho</p>
+          <h1>Sua sacola</h1>
+          <p>Duas escolhas, uma composição. Confira os detalhes antes de continuar.</p>
+        </div>
+        <div class="duas-colunas">
+          <div class="pilha">
+            <section class="painel">
+              <h2>2 itens na sacola</h2>
+              <article class="item">
+                <div class="foto mini" style="--foto:url('assets/calca.jpg')" role="img" aria-label="Calça de alfaiataria preta"></div>
+                <div>
+                  <h3>Calça de alfaiataria preta</h3>
+                  <p class="muted">Tamanho M · Preto</p>
+                  <p>Quantidade: 1</p>
+                  <label class="quantidade">Quantidade <input type="number" value="1" min="1" max="10"></label>
+                  <span class="muted pequeno">Remoção simulada</span>
+                </div>
+                <strong>R$ 980,00</strong>
+              </article>
+              <article class="item">
+                <div class="foto mini" style="--foto:url('assets/bolsa.jpg')" role="img" aria-label="Bolsa Essencial"></div>
+                <div>
+                  <h3>Bolsa Essencial</h3>
+                  <p class="muted">Tamanho Único · Azul-marinho</p>
+                  <p>Quantidade: 1</p>
+                  <label class="quantidade">Quantidade <input type="number" value="1" min="1" max="10"></label>
+                  <span class="muted pequeno">Remoção simulada</span>
+                </div>
+                <strong>R$ 1.490,00</strong>
+              </article>
+              <a href="guia-tamanhos.html">Precisa de ajuda com o tamanho?</a>
+            </section>
+            <a href="produtos.html" class="botao secundario">Continuar comprando</a>
+          </div>
+          <aside class="pilha">
+            <section class="painel">
+              <h2>Resumo do pedido</h2>
+              <div class="linha">
+                <span>Subtotal · 2 itens</span>
+                <strong>R$ 2.470,00</strong>
+              </div>
+              <div class="linha">
+                <span>Entrega em Natal/RN</span>
+                <strong>R$ 30,00</strong>
+              </div>
+              <div class="total">
+                <div class="linha">
+                  <span>Total</span>
+                  <strong>R$ 2.500,00</strong>
+                </div>
+              </div>
+              <p class="muted pequeno">Sem descontos aplicados. Valores demonstrativos.</p>
+            </section>
+            <a href="checkout.html" class="botao">Continuar para o checkout</a>
+            <div class="aviso">Entregas disponíveis exclusivamente em Natal/RN. O valor de entrega é único para este pedido. Data e horário serão definidos no agendamento.</div>
+          </aside>
+        </div>
+        <p class="muted pequeno">Itens e preços demonstrativos. Não há reserva de estoque nem cobrança neste mockup.</p>
+      </div>
+    </main>
+    <!-- Rodapé com os acessos institucionais -->
+    <footer>
+      <div class="rodape-grid">
+        <div>
+          <a class="marca" href="index.html">Elegance</a>
+          <p>Um olhar atento para o vestir. Roupas e acessórios escolhidos com cuidado.</p>
+          <p>Entregas disponíveis exclusivamente em Natal/RN.</p>
+        </div>
+        <div>
+          <h3>Links rápidos</h3>
+          <a href="produtos.html">Produtos</a>
+          <a href="produtos.html#roupas">Roupas</a>
+          <a href="produtos.html#acessorios">Acessórios</a>
+          <a href="guia-tamanhos.html">Guia de tamanhos</a>
+          <a href="historia.html">Nossa História</a>
+        </div>
+        <div>
+          <h3>Atendimento</h3>
+          <a href="rastreamento.html">Entregas</a>
+          <a href="login.html">Minha conta</a>
+          <a href="cadastro-entregador.html">Cadastro de entregador</a>
+          <a href="feedback.html">Feedback</a>
+          <span>Política de privacidade</span>
+          <span>Termos de uso</span>
+        </div>
+        <div>
+          <h3>Redes sociais</h3>
+          <span>Instagram</span>
+          <span>Facebook</span>
+        </div>
+      </div>
+      <div class="rodape-final">© Elegance · Moda e acessórios. Conteúdo e dados demonstrativos.</div>
+    </footer>
+  </body>
 </html>
