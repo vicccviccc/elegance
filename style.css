@@ -1,4 +1,4 @@
-/* Identidade visual do mockup Elegance: azul-marinho, fundo marfim e tons naturais. */
+/* cores e fontes do site */
 :root {
   --azul: #102339;
   --fundo: #faf8f4;
@@ -76,7 +76,7 @@ hr {
 .eyebrow:empty, .secao > p:empty {
   display: none;
 }
-/* Cabeçalho: duas linhas no computador e menu que quebra no celular. */
+/* menu do site */
 header {
   background: var(--azul);
   color: var(--fundo);
@@ -139,7 +139,7 @@ nav .pesquisa {
   font-size: 14px;
   padding-right: 0;
 }
-/* Elementos reutilizados nas páginas. */
+/* estilos usados em varias paginas */
 .botao {
   display: inline-flex;
   align-items: center;
@@ -218,7 +218,7 @@ nav .pesquisa {
   border: 1px solid var(--borda);
   font-size: 15px;
 }
-/* Fotografias do mockup, extraídas do PDF e armazenadas localmente. */
+/* fotos dos produtos e banners */
 .foto {
   background-color: var(--fundo);
   background-image: var(--foto);
@@ -230,7 +230,7 @@ nav .pesquisa {
   min-width: 0;
   overflow: hidden;
 }
-/* As fotos já têm descrição acessível no aria-label; ocultamos o texto de reserva. */
+/* esconde o texto em cima das fotos */
 .foto > span {
   display: none;
 }
@@ -340,7 +340,7 @@ nav .pesquisa {
   font-size: 28px;
   line-height: 1;
 }
-/* Formulários nativos: apenas controles locais, sem envio de informações. */
+/* campos dos formularios */
 .campos {
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));
@@ -565,7 +565,7 @@ th {
   background: var(--azul);
   font-weight: 500;
 }
-/* Checkout e sacola: painel lateral no desktop, empilhamento no celular. */
+/* sacola e etapas da compra */
 .duas-colunas {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
@@ -687,7 +687,7 @@ th {
   padding: 10px 0;
   border-bottom: 1px solid var(--borda);
 }
-/* Rodapé institucional. */
+/* rodape */
 footer {
   background: var(--azul);
   color: var(--fundo);
@@ -718,7 +718,7 @@ footer {
   padding-top: 24px;
   font-size: 14px;
 }
-/* Tablet: redução de espaçamento e colunas, sem largura fixa na página. */
+/* ajustes pra tablet */
 @media (max-width: 1050px) {
   .hero {
     grid-template-columns: 1fr 1fr;
@@ -762,7 +762,7 @@ footer {
     min-height: 460px;
   }
 }
-/* Celular: fluxo vertical, catálogo de duas colunas e campos com largura total. */
+/* ajustes pra celular */
 @media (max-width: 700px) {
   body {
     font-size: 16px;
